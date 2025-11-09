@@ -1,0 +1,3 @@
+@echo off
+echo Starting Credit Card Statement Parser...
+streamlit run demo_streamlit.py

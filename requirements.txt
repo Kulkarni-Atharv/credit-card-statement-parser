@@ -1,0 +1,13 @@
+# Required dependencies
+pdfplumber>=0.10.0
+PyPDF2>=3.0.0
+pandas>=2.0.0
+pydantic>=2.4.0
+python-dateutil>=2.8.2
+rapidfuzz>=3.3.1
+streamlit>=1.27.0
+pytest>=7.4.0
+
+# Optional OCR support
+pytesseract>=0.3.10
+pdf2image>=1.16.3
